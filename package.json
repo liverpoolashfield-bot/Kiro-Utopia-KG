@@ -1,0 +1,1 @@
+{"name":"monkey-reasoner","private":true,"scripts":{"test":"node --test","start":"node server/server.js"}}

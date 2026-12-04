@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monkey Reasoner</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <span id="levelTitle"></span>
+    <span id="knowledgeBox"><span id="knowledge"></span><span id="meter"><span id="meterFill"></span></span></span>
+    <span id="timer"></span>
+    <span id="stats"></span><span id="hearts" aria-label="Lives"></span><span id="comboBadge" class="hidden"></span>
+    <span id="studyStatus">Study: idle</span>
+    <button id="studyBtn" type="button">Study now</button>
+    <button id="hintBtn" type="button">Hint (-2)</button>
+    <button id="muteBtn" type="button" aria-label="Toggle sound">Sound: on</button>
+    <button id="menuBtn" type="button">Levels</button>
+  </header>
+  <div id="sentenceBox">
+    <div><b>Original:</b> <span id="baseSentence"></span></div>
+    <div><b>Your reasoning:</b> <span id="liveSentence"></span></div>
+    <div id="hintText"></div>
+  </div>
+  <canvas id="board" width="900" height="520" aria-label="Knowledge graph"></canvas>
+  <div id="teamBar" class="hidden"></div>
+  <div id="legend"></div>
+  <div id="overlay"></div>
+</div>
+<script src="js/logic.js"></script>
+<script src="js/data.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/arcade.js"></script>
+<script src="js/team.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
